@@ -1,5 +1,5 @@
-# Temperature-converter
-# 🌡️ Temperature Converter
+
+# Temperature Converter
 
 This is a simple **Temperature Converter** written in **JavaScript** as part of a React Native learning course assignment.  
 The converter supports conversions between **Celsius, Fahrenheit, and Kelvin**.
