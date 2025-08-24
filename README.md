@@ -38,7 +38,7 @@ Temperature-converter/
 ## How to Use
 1. Clone the repository:
    ```bash
-   git clone https://github.com/marycathln/Temperature-converter.git
+   git clone https://github.com/marycathline/Temperature-converter.git
 
 2.  cd Temperature-converter
 3.  Testing
